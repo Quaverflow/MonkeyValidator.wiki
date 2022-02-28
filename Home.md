@@ -53,3 +53,13 @@ For rules you want to reuse, but are not specific enough to put on a Validator c
 which you can then chain to your other validators.
 
 ![CustomResult](https://user-images.githubusercontent.com/81313844/155909848-fc6479f2-f82a-4fd9-a9a1-e8b5743533dc.jpg)
+
+## Injectable Validation
+
+Sometimes, validation can hinder testability. A complex validator can become rather troublesome for testers, especially for testing edge cases where the validation has little to bearing to the section of code being tested.
+
+We can circumvent the issue by creating an injectable service like so:
+
+![injectable validation](https://user-images.githubusercontent.com/81313844/156066301-0b0ec936-d2c7-45a8-8b74-5b029c2c1af0.jpg)
+
+This has the added advantage that if we need to inject other services that are required to fulfil our validation, those are encapsulated in the IStringValidator, and thus not required when unit testing. The IStringValidator can then be reused to add all the validation methods related to strings.
