@@ -1,6 +1,6 @@
 ## Monkey validator => a Linq approach to validation
 
-This framework aims at making validation easy, fluent and versatile.
+This library aims at making validation easy, fluent and versatile.
 
 ## Types of Validation
 
