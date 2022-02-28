@@ -41,3 +41,16 @@ You can set the optional `throwMonkeyException` flag to `true` if you just want 
 
 ![CustomResult](https://user-images.githubusercontent.com/81313844/155909081-5568fb34-49c2-489b-8ad6-15dbf1012f38.jpg)
 
+## Custom Rules
+
+For on the fly, one time only custom rules, you can simply chain a `CustomRule()` and pass in your predicate.
+
+![CustomResult](https://user-images.githubusercontent.com/81313844/155909572-eb2a1cf9-5a9b-4c10-8dd0-9e8c1aef49f3.jpg)
+
+For rules you want to reuse, but are not specific enough to put on a Validator class, I'd recommend creating a static class to extend the `MonkeyValidator<T>` with your rule fragments:
+
+![CustomResult](https://user-images.githubusercontent.com/81313844/155909683-61bad9ca-f50e-49dc-b4f8-92f702faef94.jpg)
+
+which you can then chain to your other validators.
+
+![CustomResult](https://user-images.githubusercontent.com/81313844/155909848-fc6479f2-f82a-4fd9-a9a1-e8b5743533dc.jpg)
