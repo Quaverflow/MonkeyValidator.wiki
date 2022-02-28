@@ -31,3 +31,13 @@ If you want to break the validation if a certain condition is met, you can use t
 
 ![failfast](https://user-images.githubusercontent.com/81313844/155906635-1b5d8066-9aa0-4fdd-8acc-cff656c5ce12.jpg)
 
+## Custom On Fail
+
+If you want to insert your own logic on validation failure, you can use the overload that takes an `Action<List<string>>` where `List<string>` are the validation errors.
+
+![CustomResult](https://user-images.githubusercontent.com/81313844/155908647-ed83b6f7-e41c-4529-9191-fca65e934f8c.jpg)
+
+You can set the optional `throwMonkeyException` flag to `true` if you just want to add some logic before the default exception is thrown.
+
+![CustomResult](https://user-images.githubusercontent.com/81313844/155909081-5568fb34-49c2-489b-8ad6-15dbf1012f38.jpg)
+
