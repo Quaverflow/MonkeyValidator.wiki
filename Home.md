@@ -1,4 +1,4 @@
-# Monkey validator
+## Monkey validator => a Linq approach to validation
 
 This framework aims at making validation easy, fluent and versatile.
 
