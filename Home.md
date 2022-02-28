@@ -56,7 +56,7 @@ which you can then chain to your other validators.
 
 ## Injectable Validation
 
-Sometimes, validation can hinder testability. A complex validator can become rather troublesome for testers, especially for testing edge cases where the validation has little to bearing to the section of code being tested.
+Sometimes, validation can hinder testability. A complex validator can become rather troublesome for testers, especially for testing edge cases where the validation has little to no bearing to the section of code being tested.
 
 We can circumvent the issue by creating an injectable service like so:
 
