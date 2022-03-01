@@ -15,3 +15,10 @@ You can run validations foreach item in a collection in the style of a Linq `Sel
 ![Custom](https://user-images.githubusercontent.com/81313844/156265850-d1ba7bc4-9fe6-492d-b7d3-e5452a15d4e4.jpg)
 
 For one time rules that are not provided out of the box, you can use a `CustomRule()` and pass in a predicate. Should it fail, it will be pushed into the error List like the rest.
+
+## Short Circuit
+
+![FailFast](https://user-images.githubusercontent.com/81313844/156266016-a8f87be4-1a65-46b5-a68f-44862573bcf2.jpg)
+
+If failing a rule should cause the validation to short circuit, you can use the `FailFastIf()` method and pass in a predicate and the exception to throw in case of failure.
+
