@@ -10,3 +10,8 @@ For situation where you need to verify a condition before validating, you can us
 
 You can run validations foreach item in a collection in the style of a Linq `Select()` by using the `ValidateForeach()` method, and chaining our validations as usual.
 
+## Custom Validation Rules
+
+![Custom](https://user-images.githubusercontent.com/81313844/156265850-d1ba7bc4-9fe6-492d-b7d3-e5452a15d4e4.jpg)
+
+For one time rules that are not provided out of the box, you can use a `CustomRule()` and pass in a predicate. Should it fail, it will be pushed into the error List like the rest.
