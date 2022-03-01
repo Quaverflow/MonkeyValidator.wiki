@@ -22,3 +22,9 @@ For one time rules that are not provided out of the box, you can use a `CustomRu
 
 If failing a rule should cause the validation to short circuit, you can use the `FailFastIf()` method and pass in a predicate and the exception to throw in case of failure.
 
+## Chaining
+
+![Chaining](https://user-images.githubusercontent.com/81313844/156266329-af067071-818a-4282-8505-9705f248000b.jpg)
+
+In many situations, you might want to separate the validation in different Validators. In order to chain them, all you need to do is to call `Chain()` in as part of the validation rules. There is no limit to the amount of chains you can create and if the chained validator contains chains as well, those will be triggered as well. 
+
